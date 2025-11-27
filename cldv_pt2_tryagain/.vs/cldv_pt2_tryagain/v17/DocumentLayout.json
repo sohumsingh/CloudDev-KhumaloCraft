@@ -1,0 +1,564 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\migrations\\20240531155607_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\migrations\\20240531155607_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\utilities\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\utilities\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\craftwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\craftwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\controllers\\leadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\controllers\\leadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\models\\salesleadentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\models\\salesleadentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\mywork.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\mywork.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\migrations\\20240528180130_identitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\migrations\\20240528180130_identitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\migrations\\20240528132144_initialdatabasesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\migrations\\20240528132144_initialdatabasesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv6211-cloud-development-part-2-sohum-singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{623E9D6A-78BA-4CCA-B7E8-56B0FBDB517C}|cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj|solutionrelative:cldv_pt2_tryagain\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33644838-8BEE-4935-AD39-0670094B81D4}|Solution Items{33644838-8BEE-4935-AD39-0670094B81D4}|C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{33644838-8BEE-4935-AD39-0670094B81D4}|Solution Items{33644838-8BEE-4935-AD39-0670094B81D4}|solutionrelative:.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7690711:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Cart.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Cart.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\Cart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-31T18:42:11.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SessionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Utilities\\SessionHelper.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Utilities\\SessionHelper.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Utilities\\SessionHelper.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Utilities\\SessionHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T18:37:08.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Order.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T17:57:38.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\CartItem.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T17:57:24.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-31T16:02:04.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20240531155607_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240531155607_InitialCreate.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Migrations\\20240531155607_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240531155607_InitialCreate.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Migrations\\20240531155607_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T15:56:08.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T14:57:29.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Product.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T14:52:22.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAvwHgAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T12:08:20.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Program.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Program.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Program.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T12:25:53.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\OrderConfirmation.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-31T18:42:30.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T19:41:15.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-05-31T20:29:12.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Properties\\launchSettings.json",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-31T20:30:23.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cldv_pt2_tryagain",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "RelativeToolTip": "cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-05-31T20:47:47.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAIwHEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T12:05:15.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AQIAADAAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-29T12:04:12.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20240528180130_IdentityTables.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240528180130_IdentityTables.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Migrations\\20240528180130_IdentityTables.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240528180130_IdentityTables.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Migrations\\20240528180130_IdentityTables.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T18:01:30.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "cldv_pt2_tryagain\\ScaffoldingReadMe.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-05-28T17:36:34.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LeadsController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\LeadsController.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Controllers\\LeadsController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\LeadsController.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Controllers\\LeadsController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAiwA4AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T13:33:15.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20240528132144_InitialDatabaseSetup.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240528132144_InitialDatabaseSetup.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Migrations\\20240528132144_InitialDatabaseSetup.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Migrations\\20240528132144_InitialDatabaseSetup.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Migrations\\20240528132144_InitialDatabaseSetup.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwAkAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T13:21:45.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T13:10:14.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "cldv_pt2_tryagain.csproj",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "RelativeToolTip": "cldv_pt2_tryagain\\cldv_pt2_tryagain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-05-28T13:01:20.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SalesLeadEntity.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\SalesLeadEntity.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\SalesLeadEntity.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\SalesLeadEntity.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\SalesLeadEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T12:58:18.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\appsettings.json",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\appsettings.json",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\appsettings.json",
+              "RelativeToolTip": "cldv_pt2_tryagain\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-28T12:52:00.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\AboutUs.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\AboutUs.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\AboutUs.cshtml",
+              "ViewState": "AQIAADEAAAAAAAAAAAAwwFAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-28T12:25:37.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AQIAADAAAAAAAAAAAAAmwEYAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-28T12:24:34.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-28T12:23:39.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyWork.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\MyWork.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Home\\MyWork.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Home\\MyWork.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Home\\MyWork.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAwwCUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-28T12:22:26.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-28T12:21:09.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Craftwork.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Craftwork.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Models\\Craftwork.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Models\\Craftwork.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Models\\Craftwork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T12:19:59.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "cldv_pt2_tryagain\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv6211-cloud-development-part-2-Sohum-Singh-main\\cldv_pt2_tryagain\\cldv_pt2_tryagain\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "cldv_pt2_tryagain\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T12:18:20.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

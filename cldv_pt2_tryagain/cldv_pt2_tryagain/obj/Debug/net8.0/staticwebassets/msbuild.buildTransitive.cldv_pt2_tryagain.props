@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\cldv_pt2_tryagain.props" />
+</Project>
